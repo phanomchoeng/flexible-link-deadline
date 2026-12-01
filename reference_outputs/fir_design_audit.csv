@@ -1,0 +1,2 @@
+Stored_objective_rad,Observed_objective_rad,Observed_objective_deg,Fine_grid_peak_deg,Sampled_worst_case,Fine_worst_case,Length_factor,Mass_factor,Stiffness_factor,Sampled_voltage_margin_V,Sampled_voltage_case,Fine_voltage_margin_V,Endpoint_margin_deg,Endpoint_case
+0.0210746542833008,0.0210746542833014,1.20748874513047,1.20758528244097,9,9,1.25,1.25,0.75,9.03487424536245,27,9.03485373508092,0.144632304594185,19
